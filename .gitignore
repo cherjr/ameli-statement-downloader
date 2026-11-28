@@ -1,0 +1,15 @@
+.env
+pdfs/
+*.pdf
+.chrome-profile/
+
+__pycache__/
+*.py[cod]
+
+logs/
+*.log
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
