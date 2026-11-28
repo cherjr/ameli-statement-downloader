@@ -132,18 +132,15 @@ All settings are in `.env`. The defaults come from `.env.example`.
 ## Troubleshooting
 
 **`Port 9224 is held by another Chrome` or `Port 9224 is already used by a non-Windows browser`.**
-Another browser already listens on the debug port: the Chrome of another
-downloader, or a WSL Chromium (WSL forwards its ports to Windows
-`localhost`). The script does not use or close that browser. Close it, or set
-a free port in `.env`, for example:
+Another browser already listens on the debug port: a Chrome with another
+profile, or a browser that does not run on Windows, such as a WSL Chromium
+(WSL forwards its ports to Windows `localhost`). The script does not use or
+close that browser. Close it, or set a free port in `.env`, for example:
 
 ```dotenv
 CDP_PORT=9228
 CDP_URL=http://localhost:9228
 ```
-
-Do not use 9222, 9223, 9225 or 9226: the WSL Chromium and the Monoprix, EDF
-and Philharmonie downloaders use them.
 
 **The Chrome window does not open.**
 Check `CHROME_PATH`. If the automation Chrome of this project is already

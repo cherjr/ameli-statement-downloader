@@ -104,7 +104,7 @@ class CheckBrowserTest(unittest.TestCase):
         download_ameli.check_profile_owner(owner(f"--user-data-dir={PROFILE}", "--no-first-run"), PROFILE)
 
     def test_other_profile_is_refused(self):
-        other = r"C:\Users\example\edf-invoice-downloader\.chrome-profile"
+        other = r"C:\Users\example\other-app\.chrome-profile"
 
         with self.assertRaises(RuntimeError) as context:
             download_ameli.check_profile_owner(owner(f"--user-data-dir={other}"), PROFILE)
